@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ListPreference
+        app:key="sampling_frequency"
+        app:title="@string/freq_title"
+        app:summary="@string/freq_summary"
+        app:entries="@array/freq_entries"
+        app:entryValues="@array/freq_values"
+        app:defaultValue="30000" />
+
+    <SwitchPreferenceCompat
+        app:key="background_collection"
+        app:title="@string/bg_title"
+        app:summary="@string/bg_summary"
+        app:defaultValue="true" />
+</PreferenceScreen>

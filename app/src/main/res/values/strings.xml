@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">环境记录仪</string>
+    <string name="data_list">历史数据</string>
+    <string name="settings">设置</string>
+    <string name="start">开始采集</string>
+    <string name="stop">停止采集</string>
+    <string name="history">查看历史数据</string>
+    <string name="status_idle">状态: 未采集</string>
+    <string name="status_collecting">状态: 采集中...</string>
+    <string name="filter_all">全部</string>
+    <string name="filter_light">光线</string>
+    <string name="filter_temp">温度</string>
+    <string name="low_battery">电量警告</string>
+    <string name="low_battery_msg">设备电量较低，建议停止采集</string>
+    <string name="freq_title">采样频率</string>
+    <string name="freq_summary">选择数据采集频率</string>
+    <string name="bg_title">后台采集</string>
+    <string name="bg_summary">允许在后台采集数据</string>
+
+    <string-array name="freq_entries">
+        <item>30秒</item>
+        <item>1分钟</item>
+    </string-array>
+    <string-array name="freq_values">
+        <item>30000</item>
+        <item>60000</item>
+    </string-array>
+</resources>
